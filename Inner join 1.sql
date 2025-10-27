@@ -1,0 +1,1 @@
+select * from library_members l inner join borrow_records br on l.memeber_id = br.memeber_id;

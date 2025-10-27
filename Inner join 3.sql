@@ -1,0 +1,1 @@
+select member_name, borrow_date, title from library_members l , borrow_records br , books b where l.memeber_id=br.memeber_id and br.Book_id=b.Book_id;
